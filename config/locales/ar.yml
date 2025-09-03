@@ -1,0 +1,152 @@
+ar:
+  hello: "مرحبا بالعالم"
+  
+  # Common UI elements
+  common:
+    welcome: "مرحباً"
+    login: "تسجيل الدخول"
+    logout: "تسجيل الخروج"
+    register: "التسجيل"
+    email: "البريد الإلكتروني"
+    password: "كلمة المرور"
+    password_confirmation: "تأكيد كلمة المرور"
+    first_name: "الاسم الأول"
+    last_name: "الاسم الأخير"
+    name: "الاسم"
+    submit: "إرسال"
+    cancel: "إلغاء"
+    save: "حفظ"
+    edit: "تحرير"
+    delete: "حذف"
+    create: "إنشاء"
+    update: "تحديث"
+    back: "العودة"
+    show: "عرض"
+    search: "البحث"
+    filter: "تصفية"
+    sort: "ترتيب"
+    yes: "نعم"
+    no: "لا"
+    loading: "جاري التحميل..."
+    error: "خطأ"
+    success: "نجح"
+    warning: "تحذير"
+    info: "معلومات"
+
+  # Navigation
+  navigation:
+    home: "الرئيسية"
+    products: "المنتجات"
+    categories: "الفئات"
+    orders: "الطلبات"
+    cart: "السلة"
+    profile: "الملف الشخصي"
+    admin: "لوحة الإدارة"
+    dashboard: "لوحة التحكم"
+
+  # Product related
+  products:
+    title: "المنتجات"
+    name: "اسم المنتج"
+    description: "الوصف"
+    price: "السعر"
+    stock: "المخزون"
+    category: "الفئة"
+    image: "الصورة"
+    available: "متوفر"
+    out_of_stock: "غير متوفر"
+    add_to_cart: "أضف إلى السلة"
+    quantity: "الكمية"
+    total: "المجموع"
+
+  # Order related
+  orders:
+    title: "الطلبات"
+    order_number: "رقم الطلب"
+    status: "الحالة"
+    total_amount: "المبلغ الإجمالي"
+    order_date: "تاريخ الطلب"
+    pending: "في الانتظار"
+    processing: "قيد المعالجة"
+    shipped: "تم الشحن"
+    delivered: "تم التسليم"
+    cancelled: "ملغي"
+
+  # Cart related
+  cart:
+    title: "سلة التسوق"
+    empty: "السلة فارغة"
+    items: "العناصر"
+    subtotal: "المجموع الفرعي"
+    checkout: "الدفع"
+    remove: "إزالة"
+
+  # User related
+  users:
+    profile: "الملف الشخصي"
+    account: "الحساب"
+    settings: "الإعدادات"
+    role: "الدور"
+    admin: "مدير"
+    customer: "عميل"
+    created_at: "تاريخ الإنشاء"
+    last_seen: "آخر ظهور"
+
+  # Categories
+  categories:
+    title: "الفئات"
+    name: "اسم الفئة"
+    create: "إنشاء فئة جديدة"
+
+  # Messages
+  messages:
+    success:
+      created: "تم الإنشاء بنجاح"
+      updated: "تم التحديث بنجاح"
+      deleted: "تم الحذف بنجاح"
+      logged_in: "تم تسجيل الدخول بنجاح"
+      logged_out: "تم تسجيل الخروج بنجاح"
+      registered: "تم التسجيل بنجاح"
+      added_to_cart: "تم إضافة المنتج إلى السلة"
+      order_placed: "تم تقديم الطلب بنجاح"
+    
+    errors:
+      not_found: "العنصر غير موجود"
+      unauthorized: "غير مصرح لك بالوصول"
+      validation_failed: "فشل في التحقق من البيانات"
+      login_failed: "فشل في تسجيل الدخول"
+      registration_failed: "فشل في التسجيل"
+      insufficient_stock: "المخزون غير كافي"
+      invalid_quantity: "كمية غير صحيحة"
+      server_error: "خطأ في الخادم"
+
+  # Validations
+  validations:
+    required: "هذا الحقل مطلوب"
+    invalid_email: "عنوان بريد إلكتروني غير صحيح"
+    invalid_locale: "لغة غير صحيحة '%{locale}'. اللغات المتاحة هي: %{available_locales}"
+    password_too_short: "كلمة المرور قصيرة جداً"
+    passwords_dont_match: "كلمات المرور غير متطابقة"
+    must_be_positive: "يجب أن يكون رقماً موجباً"
+    must_be_number: "يجب أن يكون رقماً"
+
+  # Date and time
+  datetime:
+    now: "الآن"
+    today: "اليوم"
+    yesterday: "أمس"
+    tomorrow: "غداً"
+    this_week: "هذا الأسبوع"
+    last_week: "الأسبوع الماضي"
+    this_month: "هذا الشهر"
+    last_month: "الشهر الماضي"
+
+  # Custom product requests
+  custom_product_requests:
+    title: "طلبات المنتجات المخصصة"
+    description: "وصف الطلب"
+    status: "الحالة"
+    pending: "في الانتظار"
+    approved: "موافق عليه"
+    rejected: "مرفوض"
+    completed: "مكتمل"
